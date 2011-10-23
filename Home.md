@@ -1,1 +1,5 @@
-Welcome to the passport-local wiki!
+Welcome to the Passport-Local wiki!
+
+## Maintainers
+
+[[How To Deliver a Release]]
