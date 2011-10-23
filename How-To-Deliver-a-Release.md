@@ -12,7 +12,7 @@ Prior to building a release package, the version number should be incremented.  
 As recommended in the [npm Developer Guide](http://npmjs.org/doc/developers.html), a basic check should be conducted to ensure that the package will install.  This can be done by creating a directory, and attempting to install Passport-Local locally.
 
     $ mkdir passport-local-test
-    $ cd passport-test
+    $ cd passport-local-test
     $ npm install ../passport-local
 
 A more exhaustive check will ensure that the package can be used by an application.  This can be done by running an example application.
