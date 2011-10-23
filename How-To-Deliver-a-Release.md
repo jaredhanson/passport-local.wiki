@@ -21,7 +21,7 @@ A more exhaustive check will ensure that the package can be used by an applicati
     $ cd passport-local-test
     $ cp -R ../passport-local/examples/login login
     $ cd login
-    $ npm install ../../junction-local
+    $ npm install ../../passport-local
     $ npm install
     $ node app.js
 
