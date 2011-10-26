@@ -1,27 +1,27 @@
-Passport-HTTP is packaged and delivered as a module for [Node](http://nodejs.org).
+Passport-Local is packaged and delivered as a module for [Node](http://nodejs.org).
 
 ## Increment Version
 
 Prior to building a release package, the version number should be incremented.  This is done by modifying the version information in the following files:
 
   - `version` field in _package.json_
-  - `exports.version` property in _lib/passport-http/index.js_.
+  - `exports.version` property in _lib/passport-local/index.js_.
 
 ## Smoke Test
 
-As recommended in the [npm Developer Guide](http://npmjs.org/doc/developers.html), a basic check should be conducted to ensure that the package will install.  This can be done by creating a directory, and attempting to install Passport-HTTP locally.
+As recommended in the [npm Developer Guide](http://npmjs.org/doc/developers.html), a basic check should be conducted to ensure that the package will install.  This can be done by creating a directory, and attempting to install Passport-Local locally.
 
-    $ mkdir passport-http-test
-    $ cd passport-http-test
-    $ npm install ../passport-http
+    $ mkdir passport-local-test
+    $ cd passport-local-test
+    $ npm install ../passport-local
 
 A more exhaustive check will ensure that the package can be used by an application.  This can be done by running an example application.
 
-    $ mkdir passport-http-test
-    $ cd passport-http-test
-    $ cp -R ../passport-http/examples/basic basic
+    $ mkdir passport-local-test
+    $ cd passport-local-test
+    $ cp -R ../passport-local/examples/login login
     $ cd login
-    $ npm install ../../passport-basic
+    $ npm install ../../passport-local
     $ npm install
     $ node app.js
 
