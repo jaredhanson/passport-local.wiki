@@ -1,1 +1,3 @@
-[express-4.x-local-example](https://github.com/passport/express-4.x-local-example)
+- [express-3.x-local-example](https://github.com/passport/express-3.x-local-example)
+- [express-3.x-local-with-flash-example](https://github.com/passport/express-3.x-local-with-flash-example)
+- [express-4.x-local-example](https://github.com/passport/express-4.x-local-example)
